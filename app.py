@@ -125,10 +125,6 @@ def get_sql_chain(db):
     SQL Query: SELECT o.nom , o.description FROM option_2eme_annee o 
     JOIN filieres_est f ON o.id_formation = f.id 
     WHERE f.nom LIKE '%Développement Digital%';
-    Question: which filières are available?
-    SQL Query: SELECT nom FROM filieres_est;
-    Question: what are the requirements for GI?
-    SQL Query: SELECT bac_option, coefficient FROM conditions WHERE filiere = 'GI';
     
     Your turn:
     
